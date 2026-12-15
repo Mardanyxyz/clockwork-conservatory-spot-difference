@@ -1,6 +1,8 @@
 # The Clockwork Conservatory — Spot the Difference
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty%20entry-14665a)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400)
+[![make.fun · best-spot-the-difference-game-20261215-0400](https://make.fun/badge/best-spot-the-difference-game-20261215-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Mardanyxyz/clockwork-conservatory-spot-difference/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261215-0400/Mardanyxyz/clockwork-conservatory-spot-difference/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261215-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261215-0400)
 [![License: MIT](https://img.shields.io/badge/license-MIT-ffb703)](./LICENSE)
 [![No build step](https://img.shields.io/badge/build-none%20(static%20files)-2a9d8f)](#play-it)
 [![Offline](https://img.shields.io/badge/network-none%20required-e4572e)](#play-it)
